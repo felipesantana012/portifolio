@@ -2,7 +2,6 @@
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#101110" />
     <meta
       name="description"
@@ -13,7 +12,10 @@
     <title>Felipe Santana | Software Developer</title>
     <link rel="stylesheet" href="styles.css" />
     <script src="src/data.js" defer></script>
+    <script src="src/dom.js" defer></script>
     <script src="src/components.js" defer></script>
+    <script src="src/navigation.js" defer></script>
+    <script src="src/motion.js" defer></script>
     <script src="src/main.js" defer></script>
   </head>
   <body>
@@ -21,19 +23,16 @@
       <div class="nav-wrap">
         <a class="brand" href="#inicio" aria-label="Felipe Santana, início"
           ><span class="brand-mark">FS<span>.</span></span
-          ><span>FELIPE <small>SANTANA</small></span></a
-        >
+          ><span>FELIPE <small>SANTANA</small></span></a>
         <button
           class="menu-toggle"
           aria-expanded="false"
-          aria-controls="navigation"
-        >
+          aria-controls="navigation">
+
           Menu
         </button>
         <nav id="navigation" aria-label="Navegação principal">
-          <a href="#inicio">Início</a><a href="#sobre">Sobre</a
-          ><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a
-          ><a href="#contato">Contato</a>
+          <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
         </nav>
         <a class="nav-contact" href="#contato">Fale comigo <span>↗</span></a>
       </div>
@@ -49,8 +48,7 @@
               React, NestJS, NextJS e Spring Boot.
             </p>
             <div class="actions">
-              <a class="button primary" href="#projetos">Explorar projetos ↗</a
-              ><a class="button secondary" href="#contato">Entrar em contato</a>
+              <a class="button primary" href="#projetos">Explorar projetos ↗</a><a class="button secondary" href="#contato">Entrar em contato</a>
             </div>
           </div>
           <div class="code-art" aria-hidden="true">
@@ -98,11 +96,9 @@
             </p>
           </div>
 
-          <img
-            class="content-img"
-            src="src/img/foto-perfil.jpeg"
-            alt="Foto de perfil de Felipe Santana"
-          />
+          <div class="profile-photo">
+            <img class="content-img" src="src/img/foto-perfil.jpeg" alt="Foto de perfil de Felipe Santana" />
+          </div>
         </div>
 
         <h3 class="subheading">Tecnologias e ferramentas</h3>
@@ -125,15 +121,15 @@
         <div
           class="project-tabs"
           role="tablist"
-          aria-label="Nível dos projetos"
-        >
+          aria-label="Nível dos projetos">
+
           <button
             id="tab-junior"
             role="tab"
             aria-selected="true"
             aria-controls="panel-junior"
-            tabindex="0"
-          >
+            tabindex="0">
+
             Júnior · 2024–2025
           </button>
           <button
@@ -141,8 +137,8 @@
             role="tab"
             aria-selected="false"
             aria-controls="panel-pleno"
-            tabindex="-1"
-          >
+            tabindex="-1">
+
             Pleno · 2026–2027
           </button>
         </div>
@@ -150,8 +146,8 @@
           id="panel-junior"
           role="tabpanel"
           aria-labelledby="tab-junior"
-          class="level-section"
-        >
+          class="level-section">
+
           <div class="level-heading">
             <span class="badge">NÍVEL JÚNIOR · 2024–2025</span>
             <h3>Primeiros projetos</h3>
@@ -167,8 +163,8 @@
           role="tabpanel"
           aria-labelledby="tab-pleno"
           class="level-section"
-          hidden
-        >
+          hidden>
+
           <div class="level-heading">
             <span class="badge">NÍVEL PLENO · 2026–2027</span>
             <h3>Nova etapa</h3>
@@ -192,27 +188,23 @@
             <a
               class="button primary"
               href="mailto:felipe012santana012@gmail.com"
-              >Enviar e-mail ↗</a
-            ><a
+              >Enviar e-mail ↗</a><a
               class="button secondary"
               href="https://www.linkedin.com/in/felipesantana012"
               target="_blank"
               rel="noopener noreferrer"
-              >LinkedIn ↗</a
-            ><a
+              >LinkedIn ↗</a><a
               class="button secondary"
               href="https://github.com/felipesantana012"
               target="_blank"
               rel="noopener noreferrer"
-              >GitHub ↗</a
-            >
+              >GitHub ↗</a>
             <a
               class="button secondary"
               href="https://api.whatsapp.com/send?phone=5581988742454&text=Olá,%20Felipe!%20Gostaria%20de%20conversar%20sobre%20oportunidades%20e%20projetos."
               target="_blank"
               rel="noopener noreferrer"
-              >WhatsApp ↗</a
-            >
+              >WhatsApp ↗</a>
           </div>
         </div>
       </section>

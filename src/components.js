@@ -1,9 +1,3 @@
-function element(tag, className, text) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  if (text) node.textContent = text;
-  return node;
-}
 function renderSkills() {
   const container = document.querySelector('#skills');
   portfolioData.skills.forEach(group => {
@@ -21,6 +15,7 @@ function renderTimeline(selector, items) {
     const card = element('article', 'timeline-card');
     card.append(element('span', 'date', item.period), element('h3', '', item.title), element('p', 'place', item.place));
     if (item.description) card.append(element('p', 'muted', item.description));
+    if (item.status) card.append(createStatusBadge(item.status));
     container.append(card);
   });
 }
@@ -33,16 +28,16 @@ function projectLink(label, url) {
 }
 function renderProjects(selector, projects) {
   const container = document.querySelector(selector);
-  projects.forEach((project, index) => {
+  projects.forEach(project => {
     const card = element('article', 'project');
     const art = element('div', 'project-art');
     if (project.image) {
       const image = element('img', 'project-image');
-      image.src = project.image;
       image.alt = 'Imagem do projeto ' + project.name;
       image.loading = 'lazy';
       image.decoding = 'async';
       art.append(image);
+      image.src = project.image;
     } else {
       art.classList.add('project-art-fallback');
       art.append(element('span', '', project.name));
@@ -72,4 +67,24 @@ function renderProjects(selector, projects) {
     card.append(art, info);
     container.append(card);
   });
+}
+
+function renderCourses() {
+  const container = document.querySelector('#courses');
+  portfolioData.courses.forEach(course => {
+    const row = element('article', 'course course-item');
+    const status = createStatusBadge(course.status);
+    row.append(element('span', 'course-title', course.text), status);
+    container.append(row);
+  });
+}
+
+function createStatusBadge(status) {
+  const badge = element('span', 'course-status ' + status);
+  const icon = status === 'ongoing'
+    ? element('span', 'loading-spinner')
+    : element('span', 'course-check', '✓');
+  icon.setAttribute('aria-hidden', 'true');
+  badge.append(icon, document.createTextNode(status === 'ongoing' ? 'Em andamento' : 'Concluído'));
+  return badge;
 }

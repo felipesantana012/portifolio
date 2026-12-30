@@ -1,22 +1,19 @@
 # Portfólio de Felipe Santana
 
-Site estático em HTML, CSS e JavaScript.
+Olá! Sou Felipe Santana, Software Developer com experiência em Back-end e Full Stack.
 
-## Abrir
+Este portfólio pessoal reúne minha trajetória, formação e projetos desenvolvidos ao longo da carreira. Compartilho aqui minha evolução profissional e minha abordagem ao desenvolvimento de software com apoio de agentes de IA e responsabilidade técnica.
 
-Abra `index.html` no navegador. Para desenvolvimento, também pode usar um servidor local, como Live Server.
+## O que você encontra
 
-## Estrutura
+- **Sobre mim** — uma breve apresentação.
+- **Tecnologias e ferramentas** — conhecimentos que utilizo no desenvolvimento.
+- **Experiência e formação** — minha trajetória profissional, estudos e cursos.
+- **Projetos** — trabalhos da fase Júnior (2024–2025) e espaço para projetos da fase Pleno (2026–2027).
 
-- `index.html`: seções e navegação.
-- `styles.css`: importa os arquivos de estilo.
-- `src/styles/`: estilos base, layout, componentes e responsividade.
-- `src/data.js`: tecnologias, experiência, formação, cursos e projetos.
-- `src/components.js`: funções que criam os cards.
-- `src/main.js`: inicialização e navegação.
+## Contato
 
-## Atualizar projetos
-
-Edite a lista `juniorProjects` em `src/data.js`. Cada item aceita `name`, `description`, `year`, `technologies`, `repository` e `demo`. Os dois links são opcionais. A lista plenoProjects alimenta a aba Pleno 2026–2027. Adicione itens com os mesmos campos usados em juniorProjects. A mensagem de projetos futuros desaparece quando a lista contém itens.
-
-Os nomes e links dos projetos iniciais vieram do repositório do portfólio anterior. A faixa 2024–2025 identifica a etapa da carreira; ajuste as datas individuais se necessário.
+- [LinkedIn](https://www.linkedin.com/in/felipesantana012/)
+- [GitHub](https://github.com/felipesantana012)
+- [E-mail](mailto:felipe012santana012@gmail.com)
+- [Portifolio](https://portifolio-felipe12.vercel.app/)

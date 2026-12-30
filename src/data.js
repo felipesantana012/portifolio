@@ -1,4 +1,3 @@
-// Dados do portfólio. Edite este arquivo para atualizar o conteúdo.
 const portfolioData = {
   skills: [
     {
@@ -67,24 +66,43 @@ const portfolioData = {
     {
       title: 'Análise e Desenvolvimento de Sistemas',
       place: 'UniAmérica',
+      status: 'ongoing',
       period: 'Em andamento · 2026–2028',
     },
     {
       title: 'Técnico em Informática para Internet',
       place: 'IFPE',
+      status: 'completed',
       period: 'Concluído em 2020',
     },
   ],
   courses: [
-    'Cod3r · AI Driven Development · Formação em andamento',
-    'Bootcamp Itaú · Java com Inteligência Artificial · DIO · 45h · Concluído em 2026',
-    'Programa Desenvolve · Back-end com Node.js · 372h · 2024',
-    'Codifica +praTi · Full Stack com Java Spring e React · 260h · 2024',
-    'Oracle Next Education · Front-end com React · 309h · 2024',
-    'Rede Cidadã / Accenture · Desenvolvimento em equipe · 280h · 2023',
+    {
+      "text": "Cod3r · AI Driven Development",
+      "status": "ongoing"
+    },
+    {
+      "text": "Bootcamp Itaú · Java com Inteligência Artificial · DIO · 45h · 2026",
+      "status": "completed"
+    },
+    {
+      "text": "Programa Desenvolve · Back-end com Node.js · 372h · 2024",
+      "status": "completed"
+    },
+    {
+      "text": "Codifica +praTi · Full Stack com Java Spring e React · 260h · 2024",
+      "status": "completed"
+    },
+    {
+      "text": "Oracle Next Education · Front-end com React · 309h · 2024",
+      "status": "completed"
+    },
+    {
+      "text": "Rede Cidadã / Accenture · Desenvolvimento em equipe · 280h · 2023",
+      "status": "completed"
+    }
   ],
   plenoProjects: [],
-  // Projetos do portfólio anterior. Adicione novos itens nesta lista.
   juniorProjects: [
     {
       name: 'Clone Front Google Meet',
